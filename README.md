@@ -29,6 +29,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Model benchmark harnesses
 
+- [Arena-Hard-Auto](https://github.com/Arena-OSS/arena-hard-auto) - Automatic benchmark that uses an LLM judge on hard, real user prompts to approximate human preference rankings.
 - [HELM](https://github.com/stanford-crfm/helm) - Stanford framework for holistic, reproducible evaluation of language models across many scenarios and metrics.
 - [Language Model Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - Framework for few-shot evaluation of language models on hundreds of standard benchmarks.
 - [Lighteval](https://github.com/huggingface/lighteval) - Hugging Face toolkit for evaluating LLMs across several inference back ends.
