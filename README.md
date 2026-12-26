@@ -27,6 +27,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Library for evaluating retrieval-augmented generation and other LLM applications with reference-free and reference-based metrics.
 - [serum](https://github.com/agentskillspro/serum) - Command-line tool that ranks models on domain test batteries and fails CI on behaviour regressions (maintained by the list authors' affiliates).
 - [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM experiments and agents with feedback functions on traces.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) — Connectors and runnable examples for measuring application and agent outputs. The resulting signals can be used in a team's review rules; live measurements use the NeoMundi API.
 
 ## Model benchmark harnesses
 
