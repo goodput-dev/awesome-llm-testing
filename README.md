@@ -19,6 +19,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Evaluation frameworks
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Pytest plugin for checking recorded agent traces and tool calls offline.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Pytest-style framework for unit testing LLM outputs with metrics such as answer relevancy, faithfulness and hallucination.
 - [Evalkeeper](https://github.com/seanhudson/evalkeeper) - TypeScript eval harness that compares models on a person-confirmed answer key, with a weekly drift check.
 - [Evidently](https://github.com/evidentlyai/evidently) - Framework for evaluating, testing and monitoring ML and LLM systems, with built-in metrics and test suites.
